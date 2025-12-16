@@ -1,0 +1,25 @@
+{
+  "compilerOptions": {
+    "target": "es2020",                      // ← главное изменение
+    "lib": ["es2020", "dom"],                // ← добавьте es2020 вместо es7
+    "module": "es2020",                      // уже хорошо
+    "moduleResolution": "node",
+    "jsx": "react-jsx",                      // ← лучше, чем просто "react" (для React 17+)
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "strict": false,                          // ← включите strict-режим (очень полезно)
+    "noImplicitReturns": true,
+    "noUnusedParameters": true,
+    "outDir": "dist",
+    "sourceMap": true,
+    "skipLibCheck": true,                    // ← ускоряет компиляцию
+    "allowJs": false
+  },
+  "include": [
+    "src/**/*"                               // ← явно укажите, что компилировать
+  ],
+  "exclude": [
+    "node_modules",
+    "dist"
+  ]
+}
